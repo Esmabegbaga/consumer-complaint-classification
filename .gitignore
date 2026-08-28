@@ -1,0 +1,35 @@
+# Büyük veri dosyaları
+complaints.csv
+clean_complaints.parquet
+
+# macOS sistem dosyaları
+.DS_Store
+
+# Python geçici dosyaları
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter geçici dosyaları
+.ipynb_checkpoints/
+
+# Python sanal ortamları
+venv/
+.venv/
+env/
+
+# IDE / editör dosyaları
+.vscode/
+
+# Streamlit yerel ayarları
+.streamlit/
+
+# Log ve geçici dosyalar
+*.log
+*.tmp
+# Anaconda / Jupyter çalışma klasörleri
+anaconda_projects/
+.ipynb_checkpoints/
+
+# Ana klasördeki eski notebook kopyası
+/01_EDA.ipynb
